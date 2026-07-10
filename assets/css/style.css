@@ -1,0 +1,37 @@
+.spinner{ 
+    top:0;
+    left:0; 
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    display: flex;
+    justify-content:center;
+    align-items:center ;
+    background-color: rgba(255,255,255,0.8);
+  }
+
+
+  body{ 
+      background-color: rgb(226, 245, 255)  !important;
+  }
+
+  .card{
+      border-radius:25px !important;
+     transition:all 0.4s linear;
+  }
+
+  .card:hover{ 
+          transform:scale(1.05);
+  } 
+
+
+  .card-header h5{ 
+            font-size:23px;
+  }
+
+
+  .card-body figure img{ 
+           height: 400px;
+           width: 100%;
+          
+      }
